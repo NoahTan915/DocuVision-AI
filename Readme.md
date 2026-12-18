@@ -37,7 +37,7 @@ This project consists of two main parts: a Python backend and a Next.js frontend
 ```bash
 git clone https://github.com/abdulrahman-riyad/multi-modal-RAG.git
 cd multi-modal-RAG
-```
+``` 
 
 ### Step 2: Configure Environment Variables
 
