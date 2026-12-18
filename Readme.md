@@ -27,7 +27,7 @@ The application features a modern, responsive frontend built with Next.js and a 
 This project consists of two main parts: a Python backend and a Next.js frontend. You will need to run them in two separate terminals.
 
 ### Prerequisites
-
+ 
 -   Python 3.12
 -   Node.js 18.17+
 -   A Google AI API Key
